@@ -9,12 +9,4 @@
 7）访问地址。
 ```
 
-注：pjs单文件模板中的style使用的是less写法，在template中引入对应的样式时可以使用p-style:class=".classname"。
-```
-如果是：
-.a {
-  h1{}
-  .b{}
-}
-在template中引用,可以写成p-style:class=".a_h1"和p-style:class=".a_.b"
-```
+注：pjs单文件模板中的style使用的是less写法
