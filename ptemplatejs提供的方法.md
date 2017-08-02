@@ -63,4 +63,7 @@ stop 动画停止
   stop();
 delay 动画暂停并等待执行或延迟
   delay(time);
+
+store(name, data) 
+数据仓库，可以共享数据
 ```
