@@ -65,5 +65,14 @@ delay 动画暂停并等待执行或延迟
   delay(time);
 
 store(name, data) 
-数据仓库，可以共享数据
+数据仓库，可以共享数据，返回store对象。
+
+```
+# store对象提供的方法
+```
+commit(data) 提交数据或更新数据
+get(name) 获取指定名称的数据或全部数据
+clear() 清空数据
+remove(name) 删除指定名称的数据或删除当前store对象
+clone(name) 克隆当前store对象为指定名称的store对象
 ```
