@@ -67,6 +67,9 @@ delay 动画暂停并等待执行或延迟
 store(name, data) 
 数据仓库，可以共享数据，返回store对象。
 
+$.lazyload(element);
+图片懒加载，需要引用tmpltags
+
 ```
 # store对象提供的方法
 ```
