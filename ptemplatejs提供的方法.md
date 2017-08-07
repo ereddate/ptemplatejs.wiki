@@ -73,9 +73,12 @@ lazyload(element)
 ```
 # store对象提供的方法
 ```
-commit(data) 提交数据或更新数据
+commit(data,msg) 提交数据或更新数据,传msg字符串将记录此次提交的数据及说明
 get(name) 获取指定名称的数据或全部数据
 clear() 清空数据
 remove(name) 删除指定名称的数据或删除当前store对象
 clone(name) 克隆当前store对象为指定名称的store对象
+diff(data) 返回与当前数据对比后的不同
+showlog(number) 返回提交记录号对应的说明及数据，不传记录号返回全部
+revert(number) 回滚到记录号对应的数据
 ```
