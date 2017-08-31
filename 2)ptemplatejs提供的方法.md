@@ -82,3 +82,44 @@ diff(data) 返回与当前数据对比后的不同
 showlog(number) 返回提交记录号对应的说明及数据，不传记录号返回全部
 revert(number) 回滚到记录号对应的数据
 ```
+# 内部方法的调用：
+```
+pTemplate.__mod__内部对象，可以外部使用的方法如下：
+
+is(b, a) 
+对象间的对比判断，返回true或false
+
+each(obj, callback)
+for循环
+
+jsonToUrlString(obj, at)
+json转url参数，返回字符串
+
+stringify(obj)
+其他类型转string类型
+
+trim(string)
+清除首尾空格
+
+dir(element, dir)
+查询标签的所有指定层级标签集，返回数组
+
+isArray(obj)
+判断是否为数组
+
+isEmptyObject(obj)
+判断是否为空对象
+
+isPlainObject(obj)
+判断是否为父级对象
+
+extend(a, b)
+对象扩展
+
+has(a, b)
+判断是否包括
+
+pSubClass对象
+扩展标签私有方法时使用对象
+
+```
