@@ -70,6 +70,8 @@ store(name, data)
 lazyload(element)
 图片懒加载，需要引用tmpltags
 
+components(name, data, component, component, ...)
+组件集，component是组件的名称，data是component的全部数据
 ```
 # store对象提供的方法
 ```
