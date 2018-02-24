@@ -10,10 +10,10 @@ $.render("name", {
 }, parent_dom, callback);
 更新后
 $.render("name", {
-props:{  //动态数据
+props:{  //动态数据，更新后会更新界面
 ...
 },
-state:{  //静态数据
+state:{  //静态数据，更新后不会更新界面
 ...
 }
 }, parent_dom, callback);
