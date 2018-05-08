@@ -18,3 +18,28 @@ state:{  //静态数据，更新后不会更新界面
 }
 }, parent_dom, callback);
 ```
+
+注：为方便小型项目的使用，最新版提供了PT对象，向PT提供相应的参数和逻辑就可以快速的开发。
+
+```
+PT({
+    router: {
+        "/test": function(e, args) {
+            console.log(args.title);
+        }
+    },
+    store: {
+        state: {
+            api: {
+                getdata: "/"
+            }
+        },
+        props: {
+            title: "test"
+        }
+    },
+    ready: function(data) {
+        $.render("my-main", data.props, $.query("#app"))
+    }
+})
+```
