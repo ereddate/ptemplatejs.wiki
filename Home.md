@@ -23,23 +23,27 @@ state:{  //静态数据，更新后不会更新界面
 
 ```
 PT({
-    router: {
-        "/test": function(e, args) {
-            console.log(args.title);
-        }
-    },
-    store: {
-        state: {
-            api: {
-                getdata: "/"
-            }
-        },
-        props: {
-            title: "test"
-        }
-    },
-    ready: function(data) {
-        $.render("my-main", data.props, $.query("#app"))
-    }
+	router: {
+		"/test": function(e, args) {
+			console.log(args.title);
+			$.update("my-main", {
+				title: "test 2018"
+			})
+		}
+	},
+	store: {
+		name: "my-main",
+		state: {
+			api: {
+				getdata: "/"
+			}
+		},
+		props: {
+			title: "test"
+		}
+	},
+	ready: function(data) {
+		$.render("my-main", data.props, $.query("#app"))
+	}
 })
 ```
