@@ -125,7 +125,7 @@ pSubClass对象
 扩展标签私有方法时使用对象
 
 ```
-#加载外部文件
+# 加载外部文件
 ```
 use(files, callback, options)
 引用一个或多个外部javascript或css文件，多文件名用空格分隔
@@ -133,7 +133,7 @@ use(files, callback, options)
 useConfig(options)
 引用文件配置，保留两个字段alias文件昵称集、base基础目录
 ```
-#模块文件的引用
+# 模块文件的引用
 ```
 define(name, dependents, function(require, exports, module){ var a = reuqire(module name); })
 模块文件的创建及使用，配合加载外部文件的方法使用。
