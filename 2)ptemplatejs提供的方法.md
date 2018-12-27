@@ -83,6 +83,7 @@ clone(name) 克隆当前store对象为指定名称的store对象
 diff(data) 返回与当前数据对比后的不同
 showlog(number) 返回提交记录号对应的说明及数据，不传记录号返回全部
 revert(number) 回滚到记录号对应的数据
+find(sql语句) 通过sql语句查询相应的数据
 ```
 # 内部方法的调用：
 ```
